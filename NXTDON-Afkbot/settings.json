@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "BOT01",
+    "username": "warror121",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "warrior77.mcsh.gg",
+    "port": 25565,
     "version": "",
     "try-creative": false
   },
